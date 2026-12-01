@@ -86,7 +86,7 @@ plt.show()
 
 同じ荷を蓄えるなら、容量の大きい器ほど蓄えるエネルギーが小さく、表面のポテンシャルも低い。
 蓄えられる荷の上限は、表面付近の場の強さが周囲の媒質の耐える限界 $E_{\max}$ を超えるところで決まる。これを超えると放電が起こる（@cnj-breakdown）。
-人体程度の大きさ（$R \approx 0.5$ m）では、基準値 $\lambda_M = 300$ m（@cnj-range-value）のもとで $\kappa R \approx 1.7\times10^{-3}$ となり、容量は遮蔽のない場合とほぼ同じ $C_M \approx 0.5\ \mathrm{mana^2/J}$ になる（@eq-epsilon-def）。
+人体程度の大きさ（$R \approx 0.5$ m）では、基準値 $\lambda_M = 10$ m（@cnj-range-value）のもとで $\kappa R \approx 0.05$ となり、容量は遮蔽のない場合より 5% ほど大きいだけの $C_M \approx 0.5\ \mathrm{mana^2/J}$ になる（@eq-epsilon-def）。
 このとき 1 mana を蓄えたエネルギーは 1 J、100 mana なら 10 kJ である。
 
 ::: {#cnj-breakdown}
@@ -94,7 +94,7 @@ plt.show()
 媒質には、それ以上の魔力場の強さに耐えられない限界値 $E_{\max}$ がある。限界を超えた領域では媒質中の荷の担い手が加速されて連鎖的に増え、蓄えた荷が一気に流れ出す。
 :::
 
-@cnj-breakdown は、魔法の暴走と、器の大きさで術者の能力に上限がつくことの両方を説明する候補である。
+@cnj-breakdown は、魔法の暴走と、体外へ一度に放てる荷の量に上限がつくことの両方を説明する候補である。
 半径 $R$ の器の場合、@eq-yukawa から $\kappa R \ll 1$ で $Q_{\max} \approx 4\pi\varepsilon_M R^2 E_{\max}$ となる。
 
 ## 検算

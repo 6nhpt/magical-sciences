@@ -93,5 +93,5 @@ $\kappa = 0$ では安定な平衡点は存在せず、$\kappa > 0$ では存在
 $$
 \phi_M(R) - \phi_M(0) = \phi_M(0)\left(\frac{\sinh\kappa R}{\kappa R} - 1\right) \approx \phi_M(0)\,\frac{(\kappa R)^2}{6}
 $$ {#eq-trap-depth}
-で、殻が到達長より十分小さいと、ほとんど効かない。$\lambda_M = 300$ m（@cnj-range-value）で半径 1 m の殻なら、深さは中心のポテンシャルの $2\times10^{-6}$ 倍しかない。
+で、殻が到達長より十分小さいと、ほとんど効かない。$\lambda_M = 10$ m（@cnj-range-value）で半径 1 m の殻なら、深さは中心のポテンシャルの $2\times10^{-3}$ 倍しかない。部屋ほどの半径 5 m の殻で約 0.04 倍になる。
 到達長と同程度の大きさの構造物で初めて、捕捉は実用的な強さになる。
