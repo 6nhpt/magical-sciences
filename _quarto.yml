@@ -5,6 +5,7 @@ project:
     - index.qmd
     - 00_foundations/*.qmd
     - 01_fundamental_physics/*.qmd
+    - 02_phenomena/*.qmd
     - glossary/*.qmd
 
 book:
@@ -26,6 +27,9 @@ book:
         - 01_fundamental_physics/static_fields.qmd
         - 01_fundamental_physics/energy.qmd
         - 01_fundamental_physics/interaction_with_matter.qmd
+    - part: "古典魔法の再解釈"
+      chapters:
+        - 02_phenomena/attributes.qmd
     - part: "研究課題"
       chapters:
         - 00_foundations/open_problems.qmd
