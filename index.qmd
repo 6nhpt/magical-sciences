@@ -12,61 +12,6 @@ number-sections: false
 [第 0 版（作業中）]{.ms-edition}
 :::
 
-::: {#fig-sigil}
-```{=html}
-<div class="ms-plate" aria-hidden="true">
-<svg class="ms-sigil" viewBox="-250 -250 500 500">
-  <defs>
-    <path id="ms-ring-a" d="M0,-214 a214,214 0 1,1 0,428 a214,214 0 1,1 0,-428"/>
-    <path id="ms-ring-b" d="M0,-186 a186,186 0 1,1 0,372 a186,186 0 1,1 0,-372"/>
-  </defs>
-
-  
-
-  <g class="ms-spin ms-spin-slow">
-    <circle r="242" class="ms-line"/>
-    <circle r="232" class="ms-tick-minor"/>
-    <circle r="232" class="ms-tick-major"/>
-    <circle r="224" class="ms-line ms-faint"/>
-  </g>
-
-  <g class="ms-spin ms-spin-rev">
-    <text class="ms-ring-text">
-      <textPath href="#ms-ring-a" textLength="1336" lengthAdjust="spacing">∂μFμν + κ²Aν = μM Jν ✦ ∂ρM/∂t + ∇·JM = 0 ✦ ω² = c²k² + c²κ² ✦ U = ½∫ρφ dV ✦ C = 4πεR·2κR/(1−e⁻²ᵏᴿ) ✦</textPath>
-    </text>
-  </g>
-
-  <g class="ms-spin ms-spin-mid">
-    <circle r="198" class="ms-line ms-faint"/>
-    <text class="ms-ring-text ms-ring-jp">
-      <textPath href="#ms-ring-b" textLength="1160" lengthAdjust="spacing">魔力荷保存 ・ 到達長三百米 ・ 遮断周波数 ・ 球殻容量 ・ 体積荷 ・ 第二法則 ・ 変換経路 ・</textPath>
-    </text>
-    <circle r="172" class="ms-line"/>
-  </g>
-
-  <!-- 半径はベッセル関数 J0 の零点の比 (2.405 : 5.520 : 8.654 : 11.792) -->
-  <g class="ms-spin ms-spin-fast">
-    <circle r="160" class="ms-line ms-dash-a"/>
-    <circle r="117.4" class="ms-line"/>
-    <circle r="74.9" class="ms-line ms-dash-b"/>
-    <circle r="32.6" class="ms-line ms-accent"/>
-    <polygon class="ms-star" points="0.0,-117.4 50.9,105.8 -91.8,-73.2 114.5,26.1 -114.5,26.1 91.8,-73.2 -50.9,105.8"/>
-    <polygon class="ms-star ms-faint" points="0.0,-117.4 114.5,26.1 -50.9,105.8 -91.8,-73.2 91.8,-73.2 50.9,105.8 -114.5,26.1"/>
-    <g class="ms-numerals">
-      <text x="0" y="-134">I</text><text x="107.9" y="-82">II</text><text x="134.5" y="34.7">III</text>
-      <text x="59.9" y="128.3">IV</text><text x="-59.9" y="128.3">V</text><text x="-134.5" y="34.7">VI</text>
-      <text x="-107.9" y="-82">VII</text>
-    </g>
-  </g>
-
-  <text class="ms-core-glyph" x="0" y="14">φ</text>
-</svg>
-</div>
-```
-
-扉の魔法陣。本文の内容を図案にしたもので、作図の規則は次のとおり。同心円の半径の比は 0 次ベッセル関数の零点の比 $2.405 : 5.520 : 8.654 : 11.792$ で、円形の領域に閉じ込めた魔力場の固有モードの節の位置にあたる（@exr-circle）。外周の文字列は場の方程式（@eq-proca）、連続の式（@eq-continuity）、分散関係（@eq-dispersion）、静的エネルギー（@eq-static-energy）、球殻の容量（@eq-capacity）。七芒星の頂点 I から VII は公理 1 から 7 に対応する。
-:::
-
 ## 前提
 
 魔法を、既知の物理法則に新しい場を一つ加えた体系として記述する。

@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="科学的に怒られない魔法入門 / Magical Sciences" width="100%">
-</p>
-
 # 科学的に怒られない魔法入門
 
 魔法を、既知の物理法則に魔力場を一つ加えた体系として記述する研究リポジトリ。

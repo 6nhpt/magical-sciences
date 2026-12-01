@@ -49,10 +49,6 @@ p { text-align: justify; }
 table { font-size: 0.93em; }
 
 /* ---------- home ---------- */
-$ms-plate: #080b12;
-$ms-line: #9fd3e3;
-$ms-gold: #d4b26a;
-$ms-violet: #a593e0;
 
 .ms-home #title-block-header { display: none; }
 
@@ -72,29 +68,3 @@ $ms-violet: #a593e0;
 }
 .ms-sub { display: block; margin-top: 0.5rem; font-family: "Noto Serif JP", serif; opacity: 0.8; }
 .ms-edition { display: block; margin-top: 0.2rem; font-size: 0.85rem; opacity: 0.6; }
-
-.ms-plate {
-  background: $ms-plate;
-  padding: clamp(1rem, 4vw, 2rem);
-  border-radius: 2px;
-}
-.ms-sigil { width: 100%; max-width: 440px; display: block; margin: 0 auto; overflow: visible; }
-.ms-sigil .ms-line { fill: none; stroke: $ms-line; stroke-width: 1; opacity: 0.7; }
-.ms-sigil .ms-faint { opacity: 0.3; }
-.ms-sigil .ms-accent { stroke: $ms-gold; opacity: 0.85; }
-.ms-sigil .ms-dash-a { stroke-dasharray: 2 6; }
-.ms-sigil .ms-dash-b { stroke-dasharray: 14 4 2 4; }
-.ms-sigil .ms-tick-minor { fill: none; stroke: $ms-line; stroke-width: 6; stroke-dasharray: 0.7 3.349; opacity: 0.5; }
-.ms-sigil .ms-tick-major { fill: none; stroke: $ms-gold; stroke-width: 12; stroke-dasharray: 1.6 119.87; opacity: 0.85; }
-.ms-sigil .ms-ring-text { font-family: "IBM Plex Mono", monospace; font-size: 13px; fill: $ms-line; opacity: 0.8; }
-.ms-sigil .ms-ring-jp { font-family: "Shippori Mincho B1", serif; font-size: 15px; fill: $ms-violet; opacity: 0.85; }
-.ms-sigil .ms-star { fill: none; stroke: $ms-violet; stroke-width: 1.1; stroke-linejoin: round; opacity: 0.8; }
-.ms-sigil .ms-numerals text { font-family: "Cinzel", serif; font-size: 13px; fill: $ms-gold; text-anchor: middle; }
-.ms-sigil .ms-core-glyph { font-family: "Shippori Mincho B1", serif; font-size: 40px; fill: #f2f4f8; text-anchor: middle; }
-
-.ms-spin { transform-origin: 0 0; animation: ms-rotate 240s linear infinite; }
-.ms-spin-rev { animation-duration: 300s; animation-direction: reverse; }
-.ms-spin-mid { animation-duration: 200s; }
-.ms-spin-fast { animation-duration: 160s; animation-direction: reverse; }
-@keyframes ms-rotate { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .ms-spin { animation: none; } }
