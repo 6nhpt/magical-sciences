@@ -37,7 +37,7 @@ $\mathbf{S}_M$ の第 2 項 $\kappa^2\phi_M\mathbf{A}_M$ は電磁気学にな�
 ## 静的なエネルギー
 
 ::: {#thm-static-energy}
-## 静的な場のエネルギー
+## 静的な場のエネルギー [VERIFIED]{.badge-status}
 時間変化のない場合、魔力場の全エネルギーは
 $$
 U_M = \frac{\varepsilon_M}{2}\int\left(E_M^2 + \kappa^2\phi_M^2\right)dV = \frac{1}{2}\int\rho_M\,\phi_M\,dV
@@ -50,7 +50,7 @@ $$ {#eq-static-energy}
 ## 容量
 
 ::: {#thm-capacity}
-## 球殻の容量
+## 球殻の容量 [VERIFIED]{.badge-status}
 半径 $R$ の球殻に荷 $Q_M$ を一様に載せたとき、表面のポテンシャルは $\phi_M(R) = Q_M/C_M$ と書け、容量 $C_M$ と蓄えられるエネルギー $U_M$ は
 $$
 C_M = 4\pi\varepsilon_M R\,\frac{2\kappa R}{1 - e^{-2\kappa R}},
@@ -86,7 +86,7 @@ plt.show()
 
 同じ荷を蓄えるなら、容量の大きい器ほど蓄えるエネルギーが小さく、表面のポテンシャルも低い。
 蓄えられる荷の上限は、表面付近の場の強さが周囲の媒質の耐える限界 $E_{\max}$ を超えるところで決まる。これを超えると放電が起こる（@cnj-breakdown）。
-人体程度の大きさ（$R \approx 0.5$ m）で到達長が 1 km なら $\kappa R \approx 5\times10^{-4}$ で、容量は遮蔽のない場合とほぼ同じ $C_M \approx 0.5\ \mathrm{mana^2/J}$ になる（@eq-epsilon-def）。
+人体程度の大きさ（$R \approx 0.5$ m）では、基準値 $\lambda_M = 300$ m（@cnj-range-value）のもとで $\kappa R \approx 1.7\times10^{-3}$ となり、容量は遮蔽のない場合とほぼ同じ $C_M \approx 0.5\ \mathrm{mana^2/J}$ になる（@eq-epsilon-def）。
 このとき 1 mana を蓄えたエネルギーは 1 J、100 mana なら 10 kJ である。
 
 ::: {#cnj-breakdown}
@@ -96,3 +96,9 @@ plt.show()
 
 @cnj-breakdown は、魔法の暴走と、器の大きさで術者の能力に上限がつくことの両方を説明する候補である。
 半径 $R$ の器の場合、@eq-yukawa から $\kappa R \ll 1$ で $Q_{\max} \approx 4\pi\varepsilon_M R^2 E_{\max}$ となる。
+
+## 検算
+
+@thm-yukawa（球殻の外側の解として）、@eq-shell、@thm-static-energy、@thm-capacity、@thm-volume-charge の容量の式は、
+動径方程式を差分法で直接解いた結果と相対誤差 $3\times10^{-4}$ 以内で一致する。
+$\kappa R = 0.1,\ 1,\ 4$ の三通りで確かめた。スクリプトは `07_research/simulations/verify_static.py` にある。

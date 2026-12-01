@@ -39,7 +39,7 @@ $$ {#eq-ohm}
 電磁気学では、静電平衡にある導体の電荷はすべて表面に集まる。魔導体ではそうならない。
 
 ::: {#thm-volume-charge}
-## 魔導体内部の体積荷
+## 魔導体内部の体積荷 [VERIFIED]{.badge-status}
 @cnj-proca、@cnj-ohm のもとで、静的な平衡にある魔導体の内部では $\mathbf{E}_M = 0$ で、ポテンシャルは一定値 $\phi_0$ をとる。このとき内部には一様な体積荷
 $$
 \rho_M = \varepsilon_M\kappa^2\phi_0

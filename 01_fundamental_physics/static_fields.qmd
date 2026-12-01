@@ -8,7 +8,7 @@ $$ {#eq-static}
 ## 点荷
 
 ::: {#thm-yukawa}
-## 点荷のつくる場
+## 点荷のつくる場 [VERIFIED]{.badge-status}
 原点に置いた点荷 $Q_M$ のつくるポテンシャルと場の強さは
 $$
 \phi_M(r) = \frac{Q_M}{4\pi\varepsilon_M}\,\frac{e^{-r/\lambda_M}}{r},
