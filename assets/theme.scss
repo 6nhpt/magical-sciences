@@ -1,0 +1,50 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Noto Sans JP", system-ui, sans-serif;
+$font-family-serif: "Noto Serif JP", serif;
+$headings-font-family: "Noto Serif JP", serif;
+$font-size-root: 17px;
+$line-height-base: 1.85;
+
+$status-axiom: #7a3e9d !default;
+$status-definition: #2f6f8f !default;
+$status-hypothesis: #b07a12 !default;
+$status-derived: #2e7d4f !default;
+$status-open: #b03a3a !default;
+$status-rejected: #777777 !default;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600&family=Noto+Serif+JP:wght@500;700&display=swap");
+
+body { font-feature-settings: "palt"; }
+p { text-align: justify; }
+
+@mixin status-block($color) {
+  border-left: 4px solid $color;
+  background: rgba($color, 0.06);
+  padding: 0.7rem 1rem 0.2rem 1rem;
+  margin: 1.2rem 0;
+  border-radius: 0 4px 4px 0;
+  > p:first-child > span:first-child,
+  .theorem-title { color: $color; font-weight: 700; }
+}
+
+.proposition { @include status-block($status-axiom); }
+.definition  { @include status-block($status-definition); }
+.conjecture  { @include status-block($status-hypothesis); }
+.theorem, .corollary, .lemma { @include status-block($status-derived); }
+.exercise    { @include status-block($status-open); }
+.rejected    { @include status-block($status-rejected); text-decoration-color: $status-rejected; }
+
+.badge-status {
+  display: inline-block;
+  font-family: ui-monospace, monospace;
+  font-size: 0.72em;
+  letter-spacing: 0.04em;
+  padding: 0.05em 0.5em;
+  margin-left: 0.4em;
+  border-radius: 3px;
+  border: 1px solid currentColor;
+  vertical-align: 0.15em;
+}
+
+table { font-size: 0.93em; }

@@ -1,0 +1,19 @@
+# 用語集 {#sec-glossary}
+
+| 用語 | 英語 | 記号 | 定義・参照 |
+|---|---|---|---|
+| 魔力場 | magical field | $A_M^\mu$ | @prp-existence、@cnj-vector |
+| 魔力荷 | magical charge | $Q_M$、$\rho_M$ | @prp-source |
+| 魔力流 | magical current | $I_M$、$\mathbf{J}_M$ | @prp-charge-conservation |
+| 魔力ポテンシャル | magical potential | $\phi_M$ | @sec-definitions |
+| 魔力場の強さ | magical field strength | $\mathbf{E}_M$ | @cnj-proca |
+| 魔磁場 | magical induction | $\mathbf{B}_M$ | @cnj-proca |
+| マナ | mana | mana | @def-mana |
+| 真空の魔誘電率 | vacuum magical permittivity | $\varepsilon_M$ | @def-epsilon |
+| 遮蔽係数 | screening constant | $\kappa$ | @def-range |
+| 到達長 | magical range | $\lambda_M$ | @def-range |
+| 遮断周波数 | cutoff frequency | $\omega_c$ | @thm-dispersion |
+| 容量 | magical capacitance | $C_M$ | @thm-capacity |
+| 魔素 | mana carrier | | @cnj-carrier |
+| 魔導体 | magical conductor | | @sec-matter |
+| 魔導率 | magical conductivity | $\sigma_M$ | @cnj-ohm |

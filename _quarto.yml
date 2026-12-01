@@ -1,0 +1,74 @@
+project:
+  type: book
+  output-dir: _book
+  render:
+    - index.qmd
+    - 00_foundations/*.qmd
+    - 01_fundamental_physics/*.qmd
+    - glossary/*.qmd
+
+book:
+  title: "科学的に怒られない魔法入門"
+  subtitle: "Magical Sciences"
+  date: today
+  date-format: "YYYY-MM-DD"
+  search: true
+  chapters:
+    - index.qmd
+    - part: "基礎"
+      chapters:
+        - 00_foundations/conventions.qmd
+        - 00_foundations/axioms.qmd
+        - 00_foundations/definitions.qmd
+    - part: "魔力の物理学"
+      chapters:
+        - 01_fundamental_physics/field_equations.qmd
+        - 01_fundamental_physics/static_fields.qmd
+        - 01_fundamental_physics/energy.qmd
+        - 01_fundamental_physics/interaction_with_matter.qmd
+    - part: "研究課題"
+      chapters:
+        - 00_foundations/open_problems.qmd
+  appendices:
+    - glossary/terminology.qmd
+
+lang: ja
+
+language:
+  crossref-prp-title: "公理"
+  crossref-prp-prefix: "公理"
+  crossref-def-title: "定義"
+  crossref-def-prefix: "定義"
+  crossref-cnj-title: "仮説"
+  crossref-cnj-prefix: "仮説"
+  crossref-thm-title: "定理"
+  crossref-thm-prefix: "定理"
+  crossref-cor-title: "系"
+  crossref-cor-prefix: "系"
+  crossref-exr-title: "未解決問題"
+  crossref-exr-prefix: "未解決問題"
+  crossref-rem-title: "注"
+  crossref-eq-prefix: "式"
+  crossref-fig-title: "図"
+  crossref-fig-prefix: "図"
+  crossref-tbl-title: "表"
+  crossref-tbl-prefix: "表"
+  crossref-ch-prefix: "章"
+  crossref-sec-prefix: "節"
+
+execute:
+  freeze: auto
+
+number-sections: true
+crossref:
+  chapters: true
+
+format:
+  html:
+    theme:
+      light: [flatly, assets/theme.scss]
+      dark: [darkly, assets/theme.scss, assets/theme-dark.scss]
+    toc: true
+    toc-depth: 3
+    html-math-method: mathjax
+    fig-align: center
