@@ -21,6 +21,7 @@ book:
         - 00_foundations/conventions.qmd
         - 00_foundations/axioms.qmd
         - 00_foundations/definitions.qmd
+        - 00_foundations/requirements.qmd
     - part: "魔力の物理学"
       chapters:
         - 01_fundamental_physics/field_equations.qmd
