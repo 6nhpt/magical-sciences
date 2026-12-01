@@ -103,7 +103,7 @@ $$ {#eq-required-capacitance}
 ```{python}
 #| echo: false
 #| label: tbl-circle-capacitance
-#| tbl-cap: "遮断周波数で共振させるのに必要な容量。$\\lambda_M = 10$ m、線の太さの半分 $a = 1$ mm。比較のため、同じ半径の孤立球の容量 $4\\pi\\varepsilon_M R$ を並べた。単位は $\\mathrm{mana^2/J}$（@eq-epsilon-def）。"
+#| tbl-cap: "遮断周波数で共振させるのに必要な容量。$\\lambda_M = 10$ m、線の太さの半分 $a = 1$ mm。比較のため、同じ半径の孤立球の容量 $4\\pi\\varepsilon_M R$ を並べた。単位は $\\mathrm{Ma/Sl}$（@eq-epsilon-def）。"
 import math
 from IPython.display import Markdown
 lam, a = 10.0, 1e-3
@@ -149,7 +149,7 @@ $$ {#eq-charging-efficiency}
 
 **導出.** 荷の総量 $Q$ は保存し、つないだ後は両者のポテンシャルが等しくなる。つなぐ前のエネルギーは $Q^2/2C_1$、つないだ後は $Q^2/2(C_1 + C_2)$ である。$\square$
 
-人体の自己容量（$C_1 \approx 0.5\ \mathrm{mana^2/J}$、@thm-capacity）から下の設計例の陣（$C_2 \approx 2.9\ \mathrm{mana^2/J}$）へ直接注ぐと、$\eta \approx 0.15$ となり、蓄えたエネルギーの 8 割以上が失われる。
+人体の自己容量（$C_1 \approx 0.5\ \mathrm{Ma/Sl}$、@thm-capacity）から下の設計例の陣（$C_2 \approx 2.9\ \mathrm{Ma/Sl}$）へ直接注ぐと、$\eta \approx 0.15$ となり、蓄えたエネルギーの 8 割以上が失われる。
 効率よく充填するには、陣の共振に合わせて少しずつ荷を送り込むか、場を介して誘導的に結合する必要がある。具体的な方法は @exr-charging に置く。
 
 ## 設計例
@@ -163,14 +163,14 @@ $$ {#eq-charging-efficiency}
 | 線の太さ | 2 mm（$a = 1$ mm） | |
 | 自己インダクタンス $L_M$ | $\mu_M \times 6.99$ m | @eq-loop-inductance |
 | 共振周波数 | 3 MHz（$f_c$ の約 0.63 倍） | @thm-no-radiation |
-| 必要な容量 | 約 $2.9\ \mathrm{mana^2/J}$ | $1/(\omega_0^2 L_M)$ |
+| 必要な容量 | 約 $2.9\ \mathrm{Ma/Sl}$ | $1/(\omega_0^2 L_M)$ |
 | 蓄積エネルギー | 1 kJ | |
-| 容量の両端のポテンシャル差 | 約 26 J/mana | $\sqrt{2U/C_M}$ |
-| 容量に蓄える荷 | 約 76 mana | $C_M V$ |
+| 容量の両端のポテンシャル差 | 約 26 Sl | $\sqrt{2U/C_M}$ |
+| 容量に蓄える荷 | 約 76 Ma | $C_M V$ |
 | 場の及ぶ範囲 | $1/\kappa_{\mathrm{eff}} \approx 13$ m | @thm-dispersion |
 
 容量は外周から 5 cm 内側に二本目の円を描き、そのあいだの帯を文字で埋めて確保する（@cnj-double-ring）。
-帯の容量で $2.9\ \mathrm{mana^2/J}$ に届くかどうかは、顔料と下地の魔誘電率が分かるまで判定できない（@exr-pigment）。
+帯の容量で $2.9\ \mathrm{Ma/Sl}$ に届くかどうかは、顔料と下地の魔誘電率が分かるまで判定できない（@exr-pigment）。
 :::
 
-陣の容量（約 2.9 mana²/J）は人体の自己容量（約 0.5 mana²/J）と同じ桁にある。直接つないでも 1 割強は陣に残り、それ以上の効率は共振に同期した充填で得る（@cor-charging、@exr-charging）。
+陣の容量（約 2.9 Ma/Sl）は人体の自己容量（約 0.5 Ma/Sl）と同じ桁にある。直接つないでも 1 割強は陣に残り、それ以上の効率は共振に同期した充填で得る（@cor-charging、@exr-charging）。

@@ -19,19 +19,19 @@
 
 ::: {#def-mana}
 ## マナ
-魔力荷の単位を **マナ**（記号 mana）とする。mol と同じく単位名をそのまま記号に使う。
+魔力荷の単位を **マナ**（記号 Ma）とする。
 :::
 
 ::: {#def-epsilon}
 ## 真空の魔誘電率
-魔力荷と魔力場の結合の強さを、真空の魔誘電率 $\varepsilon_M$ で表す。単位は $\mathrm{mana^2\,J^{-1}\,m^{-1}}$ である。
+魔力荷と魔力場の結合の強さを、真空の魔誘電率 $\varepsilon_M$ で表す。単位は $\mathrm{Ma^2\,J^{-1}\,m^{-1}}$ である。
 マナの大きさは、次の値で $\varepsilon_M$ を固定することで定める（暫定）。
 $$
-4\pi\varepsilon_M \equiv 1\ \mathrm{mana^2\,J^{-1}\,m^{-1}}
+4\pi\varepsilon_M \equiv 1\ \mathrm{Ma^2\,J^{-1}\,m^{-1}}
 $$ {#eq-epsilon-def}
 :::
 
-この定義では、遮蔽を無視できる距離にある 1 mana の荷二つが 1 m 離れているとき、互いに 1 N の力を及ぼす。
+この定義では、遮蔽を無視できる距離にある 1 Ma の荷二つが 1 m 離れているとき、互いに 1 N の力を及ぼす。
 魔法使い一人が蓄えるエネルギーの目安は @sec-requirements に置いた。これをマナ単位の荷に直す作業は @exr-scale に残す。
 
 真空の魔透磁率は $\mu_M = 1/(\varepsilon_M c^2)$ で決まる。独立な定数ではない（@prp-lorentz）。
@@ -44,13 +44,20 @@ $$ {#eq-epsilon-def}
 
 ## 組立量
 
-| 量 | 記号 | SI 単位とマナによる表記 |
-|---|---|---|
-| 魔力ポテンシャル | $\phi_M$ | $\mathrm{J\,mana^{-1}}$ |
-| 魔力場の強さ | $\mathbf{E}_M$ | $\mathrm{N\,mana^{-1}} = \mathrm{J\,mana^{-1}\,m^{-1}}$ |
-| 魔磁場 | $\mathbf{B}_M$ | $\mathrm{N\,s\,mana^{-1}\,m^{-1}}$ |
-| ベクトルポテンシャル | $\mathbf{A}_M$ | $\mathrm{N\,s\,mana^{-1}}$ |
-| 魔力流 | $I_M$ | $\mathrm{mana\,s^{-1}}$ |
-| 容量 | $C_M$ | $\mathrm{mana^2\,J^{-1}}$ |
+::: {#def-sol}
+## ソル
+魔力ポテンシャルの単位を **ソル**（記号 Sl）とし、$1\ \mathrm{Sl} = 1\ \mathrm{J\,Ma^{-1}}$ と定める。
+:::
 
-ポテンシャル差 1 J/mana の間で 1 mana の荷を動かすと、1 J の仕事になる。
+電磁気のボルト（$1\ \mathrm{V} = 1\ \mathrm{J\,C^{-1}}$）にあたる。ポテンシャル差 1 Sl の間で 1 Ma の荷を動かすと、1 J の仕事になる。
+名前は、魔力の源の一つである日光（@cnj-ambient）にちなむ。
+
+| 量 | 記号 | 単位 |
+|---|---|---|
+| 魔力ポテンシャル | $\phi_M$ | $\mathrm{Sl} = \mathrm{J\,Ma^{-1}}$ |
+| 魔力場の強さ | $\mathbf{E}_M$ | $\mathrm{Sl\,m^{-1}} = \mathrm{N\,Ma^{-1}}$ |
+| 魔磁場 | $\mathbf{B}_M$ | $\mathrm{N\,s\,Ma^{-1}\,m^{-1}}$ |
+| ベクトルポテンシャル | $\mathbf{A}_M$ | $\mathrm{N\,s\,Ma^{-1}}$ |
+| 魔力流 | $I_M$ | $\mathrm{Ma\,s^{-1}}$ |
+| 容量 | $C_M$ | $\mathrm{Ma\,Sl^{-1}} = \mathrm{Ma^2\,J^{-1}}$ |
+| 魔誘電率 | $\varepsilon_M$ | $\mathrm{Ma\,Sl^{-1}\,m^{-1}}$ |

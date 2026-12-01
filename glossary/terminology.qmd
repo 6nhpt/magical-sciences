@@ -8,7 +8,8 @@
 | 魔力ポテンシャル | magical potential | $\phi_M$ | @sec-definitions |
 | 魔力場の強さ | magical field strength | $\mathbf{E}_M$ | @cnj-proca |
 | 魔磁場 | magical induction | $\mathbf{B}_M$ | @cnj-proca |
-| マナ | mana | mana | @def-mana |
+| マナ | mana | Ma | @def-mana |
+| ソル | sol | Sl | @def-sol |
 | 真空の魔誘電率 | vacuum magical permittivity | $\varepsilon_M$ | @def-epsilon |
 | 遮蔽係数 | screening constant | $\kappa$ | @def-range |
 | 到達長 | magical range | $\lambda_M$ | @def-range |
