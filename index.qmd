@@ -1,4 +1,73 @@
-# 概要 {.unnumbered}
+---
+title: "概要"
+body-classes: ms-home
+number-sections: false
+---
+
+::: {.ms-cover}
+[科学的に怒られない魔法入門]{.ms-book-title}
+
+[Magical Sciences　魔力場の物理と古典魔法の再解釈]{.ms-sub}
+
+[第 0 版（作業中）]{.ms-edition}
+:::
+
+::: {#fig-sigil}
+```{=html}
+<div class="ms-plate" aria-hidden="true">
+<svg class="ms-sigil" viewBox="-250 -250 500 500">
+  <defs>
+    <path id="ms-ring-a" d="M0,-214 a214,214 0 1,1 0,428 a214,214 0 1,1 0,-428"/>
+    <path id="ms-ring-b" d="M0,-186 a186,186 0 1,1 0,372 a186,186 0 1,1 0,-372"/>
+  </defs>
+
+  
+
+  <g class="ms-spin ms-spin-slow">
+    <circle r="242" class="ms-line"/>
+    <circle r="232" class="ms-tick-minor"/>
+    <circle r="232" class="ms-tick-major"/>
+    <circle r="224" class="ms-line ms-faint"/>
+  </g>
+
+  <g class="ms-spin ms-spin-rev">
+    <text class="ms-ring-text">
+      <textPath href="#ms-ring-a" textLength="1336" lengthAdjust="spacing">∂μFμν + κ²Aν = μM Jν ✦ ∂ρM/∂t + ∇·JM = 0 ✦ ω² = c²k² + c²κ² ✦ U = ½∫ρφ dV ✦ C = 4πεR·2κR/(1−e⁻²ᵏᴿ) ✦</textPath>
+    </text>
+  </g>
+
+  <g class="ms-spin ms-spin-mid">
+    <circle r="198" class="ms-line ms-faint"/>
+    <text class="ms-ring-text ms-ring-jp">
+      <textPath href="#ms-ring-b" textLength="1160" lengthAdjust="spacing">魔力荷保存 ・ 到達長三百米 ・ 遮断周波数 ・ 球殻容量 ・ 体積荷 ・ 第二法則 ・ 変換経路 ・</textPath>
+    </text>
+    <circle r="172" class="ms-line"/>
+  </g>
+
+  <!-- 半径はベッセル関数 J0 の零点の比 (2.405 : 5.520 : 8.654 : 11.792) -->
+  <g class="ms-spin ms-spin-fast">
+    <circle r="160" class="ms-line ms-dash-a"/>
+    <circle r="117.4" class="ms-line"/>
+    <circle r="74.9" class="ms-line ms-dash-b"/>
+    <circle r="32.6" class="ms-line ms-accent"/>
+    <polygon class="ms-star" points="0.0,-117.4 50.9,105.8 -91.8,-73.2 114.5,26.1 -114.5,26.1 91.8,-73.2 -50.9,105.8"/>
+    <polygon class="ms-star ms-faint" points="0.0,-117.4 114.5,26.1 -50.9,105.8 -91.8,-73.2 91.8,-73.2 50.9,105.8 -114.5,26.1"/>
+    <g class="ms-numerals">
+      <text x="0" y="-134">I</text><text x="107.9" y="-82">II</text><text x="134.5" y="34.7">III</text>
+      <text x="59.9" y="128.3">IV</text><text x="-59.9" y="128.3">V</text><text x="-134.5" y="34.7">VI</text>
+      <text x="-107.9" y="-82">VII</text>
+    </g>
+  </g>
+
+  <text class="ms-core-glyph" x="0" y="14">φ</text>
+</svg>
+</div>
+```
+
+扉の魔法陣。本文の内容を図案にしたもので、作図の規則は次のとおり。同心円の半径の比は 0 次ベッセル関数の零点の比 $2.405 : 5.520 : 8.654 : 11.792$ で、円形の領域に閉じ込めた魔力場の固有モードの節の位置にあたる（@exr-circle）。外周の文字列は場の方程式（@eq-proca）、連続の式（@eq-continuity）、分散関係（@eq-dispersion）、静的エネルギー（@eq-static-energy）、球殻の容量（@eq-capacity）。七芒星の頂点 I から VII は公理 1 から 7 に対応する。
+:::
+
+## 前提
 
 魔法を、既知の物理法則に新しい場を一つ加えた体系として記述する。
 対象とする世界では魔法は古くから知られており、物理法則は現実と同じで、そこに**魔力場**が加わっている。
@@ -7,6 +76,29 @@
 出発点は、電荷・電位・電場の関係がそのまま魔力にも当てはまるのではないか、という見立てである。
 現在の作業モデルは、この見立てを一段だけ変えたものになっている。媒介する場に質量を与え、到達距離を有限にした。
 理由と帰結は @sec-field-equations に置く。
+
+## 公理
+
+| | 名称 | 内容 |
+|---|---|---|
+| I | 実在 | 魔力場は時空の各点に値を持ち、エネルギーと運動量を持つ（@prp-existence） |
+| II | 魔力荷 | 場の源は、正負の値をとる加法的な量である（@prp-source） |
+| III | 局所保存 | 魔力荷は連続の式を満たす（@prp-charge-conservation） |
+| IV | ローレンツ不変性 | 法則はローレンツ変換で形を変えず、信号の速さの上限は $c$ である（@prp-lorentz） |
+| V | 対応原理 | 魔力荷も魔力場もない領域では、既知の物理法則が成り立つ（@prp-correspondence） |
+| VI | エネルギー保存 | 物質・電磁場・魔力場を合わせた全エネルギーと全運動量は保存する（@prp-energy-conservation） |
+| VII | 線形性 | 弱い場では重ね合わせの原理が成り立つ（@prp-linearity） |
+
+: {tbl-colwidths="[6,20,74]"}
+
+## 現在の作業モデルと主な帰結
+
+1. 魔力場は 4 元ベクトル場で、質量を持つ（@cnj-vector、@cnj-proca）。静的な作用は到達長 $\lambda_M$ で指数的に減衰し、基準値は $\lambda_M = 300$ m とする（@cnj-range-value）。
+2. 同符号の魔力荷は反発し、異符号は引き合う（@thm-like-repel）。
+3. ゲージ自由度がないため、魔力ポテンシャルの値そのものが観測量になる（@thm-absolute-potential）。
+4. 遮断周波数は約 160 kHz で、音声帯の振動は遠方へ放射されない（@thm-dispersion）。
+5. 魔力荷を蓄えた物体には容量があり、蓄えられるエネルギーは $Q^2/2C$ で決まる（@thm-capacity）。
+6. 火・水・風・土などの属性は、場のエネルギーが物質へ移るときの変換経路の違いとして扱う（@cnj-attribute）。冷却を伴う魔法は、周囲へ熱を捨てる（@thm-ice）。
 
 ## 構成
 
@@ -21,13 +113,3 @@
 | 研究課題 | 未解決問題の一覧 | 随時更新 |
 
 各命題には確度を示すステータスを付ける。色分けと書式は @sec-conventions のとおり。
-
-## 現在の作業モデルの要点
-
-1. 魔力場は 4 元ベクトル場で、保存する**魔力荷**を源とする（@prp-source、@prp-charge-conservation）。
-2. 場は質量を持ち、静的な作用は到達長 $\lambda_M$ で指数的に減衰する（@cnj-proca）。
-3. 同符号の魔力荷は反発し、異符号は引き合う（@thm-like-repel）。
-4. ゲージ自由度がないため、魔力ポテンシャルの値そのものが観測量になる（@thm-absolute-potential）。
-5. 魔力荷を蓄えた物体には容量があり、蓄えられるエネルギーは $Q^2/2C$ で決まる（@thm-capacity）。
-6. 真空中の到達長の基準値は 300 m とする（@cnj-range-value）。
-7. 火・水・風・土などの属性は別々の場ではなく、場のエネルギーが物質へ移るときの変換経路の違いである（@cnj-attribute）。

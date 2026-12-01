@@ -72,6 +72,8 @@ format:
     theme:
       light: [flatly, assets/theme.scss]
       dark: [darkly, assets/theme.scss, assets/theme-dark.scss]
+    include-in-header: assets/fonts.html
+    respect-user-color-scheme: true
     toc: true
     toc-depth: 3
     html-math-method: mathjax
