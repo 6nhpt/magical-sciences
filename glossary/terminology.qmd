@@ -18,3 +18,5 @@
 | 魔導体 | magical conductor | | @sec-matter |
 | 魔導率 | magical conductivity | $\sigma_M$ | @cnj-ohm |
 | 属性 | attribute | | @cnj-attribute |
+| 魔法陣 | magic circle | | @def-circle |
+| 自己インダクタンス | self-inductance | $L_M$ | @eq-loop-inductance |

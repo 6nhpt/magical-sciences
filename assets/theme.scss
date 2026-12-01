@@ -11,6 +11,7 @@ $status-hypothesis: #b07a12 !default;
 $status-derived: #2e7d4f !default;
 $status-open: #b03a3a !default;
 $status-rejected: #777777 !default;
+$status-engineering: #4a5a8a !default;
 
 /*-- scss:rules --*/
 
@@ -33,6 +34,7 @@ p { text-align: justify; }
 .theorem, .corollary, .lemma { @include status-block($status-derived); }
 .exercise    { @include status-block($status-open); }
 .rejected    { @include status-block($status-rejected); text-decoration-color: $status-rejected; }
+.engineering { @include status-block($status-engineering); }
 
 .badge-status {
   display: inline-block;
